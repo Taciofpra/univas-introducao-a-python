@@ -10,7 +10,7 @@ def contaDigitos(Numero):
             return Digitos
         else:
             Digitos += 1
-            contador *= 10
+            subtrator *= 10
 
 def main():
     numero = int(input("Digite um número: "))
